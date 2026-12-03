@@ -14,7 +14,7 @@ jobs:
     name: Typecheck, tests and audit
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - run: bun run typecheck
@@ -26,7 +26,7 @@ jobs:
     # Builds the image and checks a public and a private server the way visitors, uploaders and attackers would.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
       - run: docker build -t squirrel-server .
       - name: Start a public and a private server
