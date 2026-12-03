@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/SquirrelScreenshot/squirrel-server/security/advisories/new
+    about: Please report vulnerabilities privately, not as a public issue.
+  - name: Problem with the Squirrel app
+    url: https://github.com/SquirrelScreenshot/squirrel/issues/new/choose
+    about: Capturing, the tray, the installer, or the app's settings.

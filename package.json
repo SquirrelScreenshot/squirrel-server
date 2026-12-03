@@ -6,7 +6,8 @@
   "scripts": {
     "start": "bun src/index.ts",
     "test": "bun test",
-    "typecheck": "tsc --noEmit -p ."
+    "typecheck": "tsc --noEmit -p .",
+    "smoke": "bun test/smoke.ts"
   },
   "dependencies": {
     "chalk": "^6.0.1",
