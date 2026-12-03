@@ -2,7 +2,7 @@
 
 The image host behind [Squirrel](https://github.com/SquirrelScreenshot/squirrel), the screenshot app. Run it as a public server anyone with the app can upload to, or lock it to just you with a key.
 
-The [self-hosting guide](https://docs.sqrl.abdullahcxd.org/self-host/run/) covers setup step by step, including Cloudflare.
+The [self-hosting guide](https://docs.sqrl.abdullahcxd.org/self-host/run/) covers setup step by step, including Cloudflare. Questions about hosting: ask on [Discord](https://discord.gg/N5qhJW4G9T).
 
 ## Run it
 
