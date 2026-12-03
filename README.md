@@ -36,6 +36,10 @@ Set these as environment variables or in a `.env` file (see `.env.example`). All
 
 Put it behind HTTPS (Caddy, nginx or Cloudflare): the app refuses plain `http://` except for `localhost`.
 
+### Behind Cloudflare
+
+Cloudflare only forwards to standard ports. If your server listens on another port, add an **Origin Rule** for its hostname with a destination port override. Then set `PUBLIC_URL` to your address, and set `TRUST_PROXY` to Cloudflare's IP ranges (from [cloudflare.com/ips](https://www.cloudflare.com/ips/), comma-separated). Rate limits then see each visitor's real address, and someone connecting to your server directly can't fake theirs.
+
 ## How it stays safe without accounts
 
 - **No API keys for users:** a public server accepts uploads from anyone, limited per address by `UPLOADS_PER_HOUR` and per file by `MAX_UPLOAD_MB`.
